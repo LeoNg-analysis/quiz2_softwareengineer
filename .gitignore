@@ -1,0 +1,23 @@
+# Frontend
+node_modules/
+dist/
+.env
+.env.local
+
+# Backend
+target/
+*.class
+*.log
+
+# IDE
+.vscode/
+.idea/
+.metadata/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+
